@@ -10,7 +10,9 @@ const base = {
   title: s.string(),
   description: s.string().optional(),
   // Every page has an explicit date: it drives sitemap lastmod, JSON-LD and ordering.
-  date: s.date()
+  date: s.date(),
+  // Last meaningful content change (sitemap lastmod, date-stale check). Defaults to date; bump it when editing a published page.
+  updated: s.date().optional()
 };
 
 /** "/about/index.html" -> "/about/" (permalinks were written as output paths). */
@@ -79,13 +81,13 @@ export default defineSite({
 
     const ordered = byDate(items);
     for (const item of ordered) {
-      site.page(item.url, item.render as () => never, { published: item.entry.data.date, updated: item.entry.data.date, noindex: item.noindex });
+      site.page(item.url, item.render as () => never, { published: item.entry.data.date, updated: item.entry.data.updated ?? item.entry.data.date, noindex: item.noindex });
     }
 
     const sitemap = sitemaps(
       "sitemap.xml",
       site.origin,
-      ordered.filter((i) => !i.noindex).map((i) => ({ loc: absoluteUrl(site.origin, i.url), lastmod: i.entry.data.date }))
+      ordered.filter((i) => !i.noindex).map((i) => ({ loc: absoluteUrl(site.origin, i.url), lastmod: i.entry.data.updated ?? i.entry.data.date }))
     );
     for (const [file, xml] of Object.entries(sitemap)) site.file(file, xml);
 

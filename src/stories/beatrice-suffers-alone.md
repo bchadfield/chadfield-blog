@@ -1,6 +1,7 @@
 ---
 title: Beatrice suffers alone
 date: 2023-12-21T22:56:29Z
+updated: 2026-12-16T00:00:00Z
 timeline: 100 years ago
 characters: ["Beatrice Williams"]
 ---
@@ -12,7 +13,7 @@ What do you do when the one you love and depend upon is gone forever? There are 
 
 Beatrice doesn’t have a choice. Everyone needs her and there’s no one to help her look after her two children. She was pregnant with Eleanor when she received the news about Gordon. Eleanor will turn six soon. She dresses herself when given the right clothes to wear. Daniel helps when he knows what to do and isn't in an unhelpful mood.
 
-Everyday is work with barely time to rest with getting the children to school, cleaning laundry, taking care of the house, and cooking. She also helps look after her mother and Gordon’s parents when they need it. 
+Every day is work with barely time to rest with getting the children to school, cleaning laundry, taking care of the house, and cooking. She also helps look after her mother and Gordon’s parents when they need it. 
 
 She keeps going for her family. Her body hurts. Feet. Shoulders. Hands. Back. Mostly her back. Stiff aches make moving slow. 
 

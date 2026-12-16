@@ -14,6 +14,7 @@ export interface PageData {
   title?: string;
   description?: string;
   date: Date;
+  updated?: Date;
   image?: string;
   timeline?: string;
 }
@@ -347,11 +348,7 @@ export function DescendantsLayout(props: { entry: BlogEntry; year: number; stori
   return (
     <Base data={props.entry.data} year={props.year}>
       <article class="wrapper region">
-        <div class="prose">
-          Exploring the similarities and differences of humankind over 4000 years, from 2000 years in the past to 2000 years into the future. How
-          does family life, birth, death, and daily life compare in Iron Age Britain compare to modern day life? What will life be like 2000 years
-          into the future?
-        </div>
+        <div class="prose">{props.entry.data.description}</div>
         <ul class="grid mt-l-xl" role="list" data-layout="50-50">
           {props.stories.map(({ entry, url }) => (
             <li class="card">
